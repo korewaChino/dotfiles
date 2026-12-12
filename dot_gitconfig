@@ -34,3 +34,5 @@
 	smudge = git-lfs smudge -- %f
 [alias]
 	ida = !cd \"${GIT_PREFIX:-.}\" && \"/var/home/cappy/opt/ida-pro-9.4/tools/teams/git-ida\"
+[credential "https://git.cappuchino.xyz"]
+	provider = generic

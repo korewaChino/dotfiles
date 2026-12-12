@@ -111,8 +111,9 @@ Comment[zh_CN]=访问互联网
 Comment[zh_HK]=連線到網際網路
 Comment[zh_TW]=連線到網際網路
 
-Exec=helium-browser-bin %U
+Exec=helium-browser-bin --ozone-platform=x11 %U
 StartupNotify=true
+StartupWMClass=helium
 Terminal=false
 Icon=net.imput.helium
 Type=Application
@@ -173,7 +174,7 @@ Name[uk]=Нове вікно
 Name[vi]=Cửa sổ Mới
 Name[zh_CN]=新建窗口
 Name[zh_TW]=開新視窗
-Exec=helium-browser-bin
+Exec=helium-browser-bin --ozone-platform=x11
 
 [Desktop Action new-private-window]
 Name=New Incognito Window
@@ -225,4 +226,4 @@ Name[uk]=Нове вікно в режимі анонімного перегля
 Name[vi]=Cửa sổ ẩn danh mới
 Name[zh_CN]=新建隐身窗口
 Name[zh_TW]=新增無痕式視窗
-Exec=helium-browser-bin --incognito
+Exec=helium-browser-bin --ozone-platform=x11 --incognito

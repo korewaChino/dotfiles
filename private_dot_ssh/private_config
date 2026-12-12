@@ -88,3 +88,7 @@ Host work-via-kikuri
     HostName 100.81.161.6
     Port 2226
     ProxyJump kikuri
+
+Host git.cappuchino.xyz
+  IdentityFile ~/.ssh/kaguya-forgejo
+  IdentitiesOnly yes

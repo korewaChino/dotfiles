@@ -62,7 +62,7 @@ bindkey "^[[3~" delete-char
 bindkey -M emacs '^[[3;3~' kill-word
 
 # pnpm
-export PNPM_HOME="/home/cappy/.local/share/pnpm"
+export PNPM_HOME='/home/cappy/.local/share/pnpm'
 case ":$PATH:" in
   ":$PNPM_HOME/bin:"*) ;;
   *) export PATH="$PNPM_HOME/bin:$PATH" ;;
@@ -104,3 +104,8 @@ export PATH="/var/home/cappy/.local/share/containers/infernet/bin:$PATH"
 
 # Added by c0mpute installer
 export PATH="$HOME/.c0mpute/bin:$HOME/.local/bin:$PATH"
+
+export PATH="$HOME/.tokenharbor/bin:$PATH" # tokenharbor cli
+
+# Added by Infernet Protocol installer
+export PATH="/var/home/cappy/.local/bin:$PATH"
