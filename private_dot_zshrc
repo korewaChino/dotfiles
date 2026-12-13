@@ -109,3 +109,4 @@ export PATH="$HOME/.tokenharbor/bin:$PATH" # tokenharbor cli
 
 # Added by Infernet Protocol installer
 export PATH="/var/home/cappy/.local/bin:$PATH"
+[ -f ~/.config/sccache/rgw.env ] && set -a && . ~/.config/sccache/rgw.env && set +a  # sccache RGW keys
