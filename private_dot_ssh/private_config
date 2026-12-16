@@ -15,10 +15,6 @@ Host ryou
     HostName 192.168.1.37
     # ProxyCommand bash -c 'nc -zw1 192.168.1.37 22 2>/dev/null && exec nc %h %p || exec ssh -W 10.11.12.5:22 net.cappuchino.xyz'
 
-Host catserver
-    HostName catserver.barking-kokanue.ts.net
-    User kita
-
 Host kikuri
     User cappy
     ForwardAgent yes
@@ -43,11 +39,6 @@ Host bocchi
     HostName 192.168.1.12
     # ProxyCommand bash -c 'nc -zw1 192.168.1.12 22 2>/dev/null && exec nc %h %p || exec ssh -W %h:%p ryou'
 
-
-Host aikoyorean
-    Hostname mc.akyr.one
-    Port 7997
-
 Host net.cappuchino.xyz
 	HostName net.cappuchino.xyz
 
@@ -55,39 +46,10 @@ Host ryou-proxy
 	HostName 10.11.12.5
 	ProxyJump net.cappuchino.xyz
 
-Host reroute-01
-    #HostName 10.10.21.69
-    #RemoteForward /run/user/1001/gnupg/S.gpg-agent /run/user/1000/gnupg/S.gpg-agent.extra
-    #StreamLocalBindUnlink yes
-    ExitOnForwardFailure yes
-    ForwardAgent yes
-    RequestTTY yes
-
-#Host work
-#    HostName 100.81.161.6
-#	Port 2226
-	
-Host poggers
-   HostName poggers.tailnet-daf2.ts.net
-
-Host remote-gateway
-    HostName 192.168.1.37          # e.g., 172.27.187.184
-    LocalForward 18789 127.0.0.1:18789
-
-Host kobo
-    HostName 192.168.1.19
-    Port 2222
-    User root
-
 Host knot.cappuchino.xyz
     HostName knot.cappuchino.xyz
     User git
     Port 2222
-
-Host work-via-kikuri
-    HostName 100.81.161.6
-    Port 2226
-    ProxyJump kikuri
 
 Host git.cappuchino.xyz
   IdentityFile ~/.ssh/kaguya-forgejo
